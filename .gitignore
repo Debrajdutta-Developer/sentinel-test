@@ -1,0 +1,16 @@
+.env*
+!.env.example
+node_modules/
+.git/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pem
+*.key
+id_rsa
+id_ed25519
+credentials.json
+service-account*.json
+.DS_Store
+.agy-temp-marker
