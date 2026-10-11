@@ -1,0 +1,8 @@
+2026-10-11T08:00:10Z [SUCCESS] user=alice ip=192.0.2.15 service=sshd method=publickey
+2026-10-11T08:05:22Z [SUCCESS] user=bob ip=192.0.2.20 service=sshd method=publickey
+2026-10-11T08:12:01Z [SUCCESS] user=svc-backup ip=198.51.100.10 service=sshd method=publickey
+2026-10-11T08:15:30Z [FAILURE] user=charlie ip=192.0.2.25 service=sshd reason="incorrect password"
+2026-10-11T08:15:45Z [SUCCESS] user=charlie ip=192.0.2.25 service=sshd method=password
+2026-10-11T08:30:00Z [SUCCESS] user=operator ip=192.0.2.30 service=sshd method=publickey
+2026-10-11T08:45:12Z [SUCCESS] user=alice ip=192.0.2.15 service=sshd method=publickey
+2026-10-11T09:00:00Z [SUCCESS] user=svc-backup ip=198.51.100.10 service=sshd method=publickey

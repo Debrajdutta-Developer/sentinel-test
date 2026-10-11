@@ -1,0 +1,13 @@
+2026-10-11T10:00:00Z [FAILURE] user=admin ip=203.0.113.99 service=web-api
+2026-10-11T10:00:00Z [FAILURE] user=root ip=203.0.113.99 service=web-api
+2026-10-11T10:00:01Z [FAILURE] user=test ip=203.0.113.99 service=web-api
+2026-10-11T10:00:01Z [FAILURE] user=guest ip=203.0.113.99 service=web-api
+2026-10-11T10:00:01Z [FAILURE] user=manager ip=203.0.113.99 service=web-api
+2026-10-11T10:00:02Z [FAILURE] user=operator ip=203.0.113.99 service=web-api
+2026-10-11T10:00:02Z [FAILURE] user=support ip=203.0.113.99 service=web-api
+2026-10-11T10:00:02Z [FAILURE] user=oracle ip=203.0.113.99 service=web-api
+2026-10-11T10:00:03Z [FAILURE] user=postgres ip=203.0.113.99 service=web-api
+2026-10-11T10:00:03Z [FAILURE] user=backup ip=203.0.113.99 service=web-api
+2026-10-11T10:00:04Z [FAILURE] user=jenkins ip=203.0.113.99 service=web-api
+2026-10-11T10:00:04Z [FAILURE] user=gitlab ip=203.0.113.99 service=web-api
+2026-10-11T10:00:05Z [FAILURE] user=master ip=203.0.113.99 service=web-api

@@ -1,0 +1,7 @@
+2026-10-11T09:00:01Z [FAILURE] user=deployer ip=192.0.2.11 service=sshd reason="auth failure"
+2026-10-11T09:00:15Z [FAILURE] user=deployer ip=192.0.2.12 service=sshd reason="auth failure"
+2026-10-11T09:00:30Z [FAILURE] user=deployer ip=198.51.100.33 service=sshd reason="auth failure"
+2026-10-11T09:00:45Z [FAILURE] user=deployer ip=203.0.113.44 service=sshd reason="auth failure"
+2026-10-11T09:01:00Z [FAILURE] user=deployer ip=203.0.113.45 service=sshd reason="auth failure"
+2026-10-11T09:01:15Z [FAILURE] user=deployer ip=198.51.100.33 service=sshd reason="auth failure"
+2026-10-11T09:01:30Z [FAILURE] user=deployer ip=192.0.2.11 service=sshd reason="auth failure"

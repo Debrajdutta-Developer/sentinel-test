@@ -1,0 +1,8 @@
+2026-10-11T11:00:00Z [SUCCESS] user=alice ip=192.0.2.10 service=sshd
+INVALID_GARBAGE_LINE_WITHOUT_STRUCTURE
+2026-10-11T11:00:05Z [FAILURE] user=bob ip=999.999.999.999 service=sshd
+2026-10-11T11:00:10Z [SUCCESS] user=charlie ip=192.0.2.20 service=sshd
+BAD_TIMESTAMP [FAILURE] user=david ip=192.0.2.30 service=sshd
+{"corrupted": "json", missing_braces
+2026-10-11T11:00:20Z [SUCCESS] user=david ip=192.0.2.30 service=sshd
+2026-10-11T11:00:25Z [FAILURE] user= ip=192.0.2.40 service=sshd

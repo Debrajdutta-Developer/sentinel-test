@@ -1,0 +1,8 @@
+2026-10-11T08:00:01Z [FAILURE] user=root ip=192.0.2.100 service=sshd reason="auth failure"
+2026-10-11T08:00:04Z [FAILURE] user=root ip=192.0.2.100 service=sshd reason="auth failure"
+2026-10-11T08:00:07Z [FAILURE] user=root ip=192.0.2.100 service=sshd reason="auth failure"
+2026-10-11T08:00:10Z [FAILURE] user=root ip=192.0.2.100 service=sshd reason="auth failure"
+2026-10-11T08:00:13Z [FAILURE] user=root ip=192.0.2.100 service=sshd reason="auth failure"
+2026-10-11T08:00:16Z [FAILURE] user=root ip=192.0.2.100 service=sshd reason="auth failure"
+2026-10-11T08:00:20Z [FAILURE] user=root ip=192.0.2.100 service=sshd reason="auth failure"
+2026-10-11T08:00:23Z [FAILURE] user=root ip=192.0.2.100 service=sshd reason="auth failure"
